@@ -95,38 +95,6 @@ stitch_fix_sampahcuan_app/
     └── update_riwayat.py              # Update riwayat transaksi
 ```
 
----
-
-## 🚀 Cara Menjalankan
-
-### 1. **Menggunakan Live Server (VS Code)**
-   - Install ekstensi "Live Server" di VS Code
-   - Klik kanan pada `index.html` → "Open with Live Server"
-   - Aplikasi akan terbuka di browser secara otomatis
-
-### 2. **Menggunakan Server Lokal Python**
-   ```bash
-   python -m http.server 8000
-   ```
-   - Kemudian buka `http://localhost:8000` di browser
-
-### 3. **Direct Browser (File Local)**
-   - Buka folder proyek di file explorer
-   - Double-click pada `index.html` (mungkin ada batasan CORS untuk fitur tertentu)
-
----
-
-## 🔧 Skrip Bantuan Python
-
-File-file Python di folder `scripts/` adalah automation tools untuk memperbarui UI:
-
-- **Modal dan UX**: `add_global_modals.py`, `add_logout_modal.py`, `add_top10_modal.py`
-- **Fitur Transaksi**: `add_withdrawal.py` (fitur penarikan dana)
-- **Update Konten**: `update_*.py` (update berbagai halaman dan komponen)
-- **Build**: `build.py` (build automation script)
-
----
-
 ## 📚 Teknologi yang Digunakan
 
 - **Frontend**: HTML5, CSS3, JavaScript (ES6+)
