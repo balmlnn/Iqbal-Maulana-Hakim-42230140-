@@ -95,36 +95,12 @@ stitch_fix_sampahcuan_app/
     └── update_riwayat.py              # Update riwayat transaksi
 ```
 
-## 📚 Teknologi yang Digunakan
-
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **Backend Support**: Python (untuk automation & update scripts)
-- **Asset Management**: PNG images untuk screenshots dan avatar
-
----
-
-## 🌐 GitHub Pages
-
-- Aplikasi ini sudah siap untuk di-publish dengan GitHub Pages dari `main` branch root.
-- Jika aktifkan GitHub Pages di repository, link preview akan menjadi:
-  `https://balmlnn.github.io/Iqbal-Maulana-Hakim-42230140-/`
-- Pastikan di Settings → Pages memilih branch `main` dan folder `/ (root)`.
-
----
-
 ## 👨‍💼 Pembuat
 
 - **Nama**: Iqbal Maulana Hakim  
 - **NIM**: 42230140
-- **Repository**: [GitHub](https://github.com/balmlnn/Iqbal-Maulana-Hakim-42230140-)
+- **Repository**: [GitHub]([https://github.com/balmlnn/Iqbal-Maulana-Hakim-42230140-](https://github.com/balmlnn/balmaulana712.github.io))
 
 ---
-
-## 📝 Catatan untuk Dosen/Reviewer
-
-1. **Lihat semua halaman** di folder `pages/` - setiap halaman punya `screen.png` untuk preview
-2. **Logika aplikasi** ada di `app.js` dan halaman individual di folder `pages/`
-3. **Automation scripts** di folder `scripts/` untuk memudahkan update konten dan UI
-4. **Struktur proyek** sudah terorganisir dengan baik untuk memudahkan navigasi dan maintenance
-
+Preview : [https://balmlnn.github.io/balmaulana712.github.io/]
 ---
