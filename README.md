@@ -138,7 +138,7 @@ File-file Python di folder `scripts/` adalah automation tools untuk memperbarui 
 ## 👨‍💼 Pembuat
 
 - **Nama**: Iqbal Maulana Hakim  
-- **NPM**: 42230140
+- **NIM**: 42230140
 - **Repository**: [GitHub](https://github.com/balmlnn/Iqbal-Maulana-Hakim-42230140-)
 
 ---
@@ -151,13 +151,3 @@ File-file Python di folder `scripts/` adalah automation tools untuk memperbarui 
 4. **Struktur proyek** sudah terorganisir dengan baik untuk memudahkan navigasi dan maintenance
 
 ---
-
-## 📞 Kontak & Support
-
-Untuk pertanyaan atau issue, silakan hubungi melalui:
-- Repository GitHub: https://github.com/balmlnn/Iqbal-Maulana-Hakim-42230140-
-- Chat dengan petugas melalui fitur Chat di aplikasi
-
----
-
-**Last Updated**: April 2026
