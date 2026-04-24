@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jadwal Pengambilan - SampahCuan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#a1d494",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "on-background": "#1a1c1e",
+                        "surface-container-low": "#f3f3f6",
+                        "on-secondary-fixed-variant": "#005313",
+                        "tertiary-container": "#a50007",
+                        "on-error": "#ffffff",
+                        "surface": "#f9f9fc",
+                        "background": "#f9f9fc",
+                        "secondary-container": "#91f78e",
+                        "surface-variant": "#e2e2e5",
+                        "secondary-fixed": "#94f990",
+                        "on-tertiary-container": "#ffaea3",
+                        "surface-container-high": "#e8e8ea",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dadadc",
+                        "on-secondary-fixed": "#002204",
+                        "on-primary-fixed-variant": "#23501e",
+                        "surface-tint": "#3b6934",
+                        "primary-fixed": "#bcf0ae",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#930005",
+                        "surface-container-highest": "#e2e2e5",
+                        "on-tertiary-fixed": "#410001",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdad5",
+                        "on-surface-variant": "#42493e",
+                        "tertiary": "#790003",
+                        "surface-bright": "#f9f9fc",
+                        "on-surface": "#1a1c1e",
+                        "outline-variant": "#c2c9bb",
+                        "on-primary-container": "#9dd090",
+                        "primary-fixed-dim": "#a1d494",
+                        "secondary": "#006e1c",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "primary-container": "#2d5a27",
+                        "inverse-surface": "#2f3133",
+                        "outline": "#72796e",
+                        "on-secondary-container": "#00731e",
+                        "surface-container": "#eeeef0",
+                        "inverse-on-surface": "#f0f0f3",
+                        "error-container": "#ffdad6",
+                        "primary": "#154212",
+                        "on-primary-fixed": "#002201",
+                        "secondary-fixed-dim": "#78dc77",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "xs": "4px",
+                        "container-padding": "20px",
+                        "sm": "8px",
+                        "stack-gap": "12px",
+                        "unit": "4px",
+                        "lg": "24px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Manrope"],
+                        "body-sm": ["Manrope"],
+                        "display-lg": ["Manrope"],
+                        "title-sm": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "label-caps": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "title-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-24 md:pb-0 flex flex-col font-body-md text-body-md">
+<!-- TopAppBar -->
+<main class="flex-grow w-full max-w-3xl mx-auto px-container-padding py-lg flex flex-col gap-lg">
+<!-- Header Section -->
+<section class="flex flex-col gap-sm">
+<h2 class="font-headline-md text-headline-md text-primary" style="">Jadwal Pengambilan Sampah</h2>
+<div class="inline-flex items-center gap-2 bg-surface-container-low px-3 py-1.5 rounded-full w-fit">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="info" style="">info</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" style="">Dilakukan 1x setiap bulan</span>
+</div>
+</section>
+<!-- Main Content Area -->
+<section class="flex flex-col gap-stack-gap">
+<!-- Upcoming Schedule Card -->
+<div class="bg-white rounded-xl shadow-[0_4px_20px_rgba(45,90,39,0.08)] border border-[#F8F9F8] p-md flex flex-col gap-md relative overflow-hidden">
+<!-- Decorative element -->
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-container opacity-5 rounded-bl-full pointer-events-none"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-wider" style="">Jadwal Terdekat</span>
+<h3 class="font-title-sm text-title-sm text-on-surface" style="">5 Mei 2026</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1" style="">08:00 - 12:00 WIB</p>
+</div>
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary shadow-[0_2px_8px_rgba(45,90,39,0.05)]">
+<span class="material-symbols-outlined" data-icon="calendar_month" style="">calendar_month</span>
+</div>
+</div>
+<hr class="border-surface-variant my-1"/>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-outline" data-icon="location_on" style="">location_on</span>
+<p class="font-body-sm text-body-sm text-on-surface" style="">Jl. Kebon Jeruk Raya No. 27, Jakarta Barat</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-outline" data-icon="local_shipping" style="">local_shipping</span>
+<p class="font-body-sm text-body-sm text-on-surface" style="">Armada: Truk Sedang (B 1234 CD)</p>
+</div>
+</div>
+<button class="mt-2 w-full h-[56px] bg-primary-container text-white font-title-sm text-title-sm rounded-lg flex items-center justify-center gap-2 hover:bg-primary transition-colors active:scale-95 duration-200" style="">
+<span class="material-symbols-outlined" data-icon="notifications_active" style="">notifications_active</span>
+                    Tambah Pengingat
+                </button>
+</div>
+<!-- Future Schedules List -->
+<div class="mt-4 flex flex-col gap-stack-gap">
+<h3 class="font-title-sm text-title-sm text-on-surface mb-2" style="">Jadwal Selanjutnya</h3>
+<!-- List Item 1 -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-lg p-3 flex items-center gap-4 hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex flex-col items-center justify-center text-primary">
+<span class="font-label-caps text-label-caps leading-none" style="">JUN</span>
+<span class="font-title-sm text-title-sm leading-none mt-1" style="">2</span>
+</div>
+<div class="flex flex-col flex-grow">
+<span class="font-body-md text-body-md text-on-surface font-medium" style="">Pengambilan Rutin</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" style="">08:00 - 12:00 WIB</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right" style="">chevron_right</span>
+</div>
+<!-- List Item 2 -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-lg p-3 flex items-center gap-4 hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex flex-col items-center justify-center text-primary">
+<span class="font-label-caps text-label-caps leading-none" style="">JUL</span>
+<span class="font-title-sm text-title-sm leading-none mt-1" style="">7</span>
+</div>
+<div class="flex flex-col flex-grow">
+<span class="font-body-md text-body-md text-on-surface font-medium" style="">Pengambilan Rutin</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" style="">08:00 - 12:00 WIB</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right" style="">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-white dark:bg-zinc-950 fixed bottom-0 w-full rounded-t-3xl border-t border-zinc-100 dark:border-zinc-800 shadow-[0_-4px_24px_rgba(45,90,39,0.06)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-6">
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 font-medium hover:text-green-700 transition-all active:scale-90 duration-150 w-16 group" href="#" style="">
+<div class="w-8 h-8 rounded-full flex items-center justify-center mb-1 group-hover:bg-zinc-100 transition-colors">
+<span class="material-symbols-outlined" data-icon="home" style="">home</span>
+</div>
+<span class="font-['Manrope'] text-[10px] font-bold tracking-tight" style="">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center text-green-800 dark:text-green-400 font-extrabold hover:text-green-700 transition-all active:scale-90 duration-150 w-16 group" href="#" style="">
+<div class="w-8 h-8 rounded-full flex items-center justify-center mb-1 bg-surface-container-low">
+<span class="material-symbols-outlined" data-icon="calendar_month" style='font-variation-settings: "FILL" 1;'>calendar_month</span>
+</div>
+<span class="font-['Manrope'] text-[10px] font-bold tracking-tight" style="">Jadwal</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 font-medium hover:text-green-700 transition-all active:scale-90 duration-150 w-16 group" href="#" style="">
+<div class="w-8 h-8 rounded-full flex items-center justify-center mb-1 group-hover:bg-zinc-100 transition-colors">
+<span class="material-symbols-outlined" data-icon="recycling" style="">recycling</span>
+</div>
+<span class="font-['Manrope'] text-[10px] font-bold tracking-tight" style="">Setor</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 font-medium hover:text-green-700 transition-all active:scale-90 duration-150 w-16 group" href="#" style="">
+<div class="w-8 h-8 rounded-full flex items-center justify-center mb-1 group-hover:bg-zinc-100 transition-colors">
+<span class="material-symbols-outlined" data-icon="history" style="">history</span>
+</div>
+<span class="font-['Manrope'] text-[10px] font-bold tracking-tight" style="">Riwayat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 font-medium hover:text-green-700 transition-all active:scale-90 duration-150 w-16 group" href="#" style="">
+<div class="w-8 h-8 rounded-full flex items-center justify-center mb-1 group-hover:bg-zinc-100 transition-colors">
+<span class="material-symbols-outlined" data-icon="person" style="">person</span>
+</div>
+<span class="font-['Manrope'] text-[10px] font-bold tracking-tight" style="">Profil</span>
+</a>
+</nav>
+</body></html>

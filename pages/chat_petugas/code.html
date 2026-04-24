@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat Petugas - SampahCuan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#a1d494",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "on-background": "#1a1c1e",
+                        "surface-container-low": "#f3f3f6",
+                        "on-secondary-fixed-variant": "#005313",
+                        "tertiary-container": "#a50007",
+                        "on-error": "#ffffff",
+                        "surface": "#f9f9fc",
+                        "background": "#f9f9fc",
+                        "secondary-container": "#91f78e",
+                        "surface-variant": "#e2e2e5",
+                        "secondary-fixed": "#94f990",
+                        "on-tertiary-container": "#ffaea3",
+                        "surface-container-high": "#e8e8ea",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dadadc",
+                        "on-secondary-fixed": "#002204",
+                        "on-primary-fixed-variant": "#23501e",
+                        "surface-tint": "#3b6934",
+                        "primary-fixed": "#bcf0ae",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#930005",
+                        "surface-container-highest": "#e2e2e5",
+                        "on-tertiary-fixed": "#410001",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdad5",
+                        "on-surface-variant": "#42493e",
+                        "tertiary": "#790003",
+                        "surface-bright": "#f9f9fc",
+                        "on-surface": "#1a1c1e",
+                        "outline-variant": "#c2c9bb",
+                        "on-primary-container": "#9dd090",
+                        "primary-fixed-dim": "#a1d494",
+                        "secondary": "#006e1c",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "primary-container": "#2d5a27",
+                        "inverse-surface": "#2f3133",
+                        "outline": "#72796e",
+                        "on-secondary-container": "#00731e",
+                        "surface-container": "#eeeef0",
+                        "inverse-on-surface": "#f0f0f3",
+                        "error-container": "#ffdad6",
+                        "primary": "#154212",
+                        "on-primary-fixed": "#002201",
+                        "secondary-fixed-dim": "#78dc77",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "xs": "4px",
+                        "container-padding": "20px",
+                        "sm": "8px",
+                        "stack-gap": "12px",
+                        "unit": "4px",
+                        "lg": "24px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Manrope"],
+                        "body-sm": ["Manrope"],
+                        "display-lg": ["Manrope"],
+                        "title-sm": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "label-caps": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md h-screen flex flex-col antialiased">
+<!-- Top App Bar -->
+<header class="bg-surface-container-lowest shadow-[0_4px_20px_rgba(45,90,39,0.04)] z-10 flex items-center px-5 py-3 sticky top-0 shrink-0">
+<button class="mr-4 text-on-surface-variant hover:text-on-surface transition-colors" style="">
+<span class="material-symbols-outlined" data-icon="arrow_back" style="">arrow_back</span>
+</button>
+<div class="flex items-center gap-3 flex-1">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden shrink-0">
+<img alt="Agent Avatar" class="w-full h-full object-cover" data-alt="professional female customer support agent wearing a headset and subtle green uniform smiling warmly" src="assets/admin_avatar.png" style=""/>
+</div>
+<div>
+<h1 class="font-title-sm text-title-sm text-on-surface" style="">Chat Petugas</h1>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-[#4CAF50]"></span>
+<span class="font-body-sm text-[12px] leading-none text-outline" style="">Online</span>
+</div>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface transition-colors" style="">
+<span class="material-symbols-outlined" data-icon="more_vert" style="">more_vert</span>
+</button>
+</header>
+<!-- Chat Canvas -->
+<main class="flex-1 overflow-y-auto p-container-padding flex flex-col gap-stack-gap bg-surface no-scrollbar">
+<!-- Date Divider -->
+<div class="flex justify-center my-2">
+<span class="bg-surface-container-low px-3 py-1 rounded-full font-label-caps text-[10px] tracking-widest text-outline-variant uppercase" style="">Hari Ini</span>
+</div>
+<!-- Admin Message 1 -->
+<div class="flex gap-3 max-w-[85%]">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden shrink-0 mt-auto shadow-sm">
+<img alt="Agent Avatar" class="w-full h-full object-cover" data-alt="professional female customer support agent wearing a headset and subtle green uniform smiling warmly" src="assets/admin_avatar.png" style=""/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-[11px] text-outline ml-1" style="">Petugas Dina • 09:41</span>
+<div class="bg-surface-container-highest text-on-surface font-body-sm text-body-sm p-4 rounded-2xl rounded-bl-sm shadow-[0_2px_8px_rgba(0,0,0,0.02)]" style="">
+                    Halo Sobat Eco! Ada yang bisa kami bantu terkait penjemputan atau penyetoran sampah hari ini?
+                </div>
+</div>
+</div>
+<!-- User Message 1 -->
+<div class="flex gap-3 max-w-[85%] self-end">
+<div class="flex flex-col gap-1 items-end">
+<span class="font-label-caps text-[11px] text-outline mr-1" style="">09:43</span>
+<div class="bg-primary-container text-on-primary font-body-sm text-body-sm p-4 rounded-2xl rounded-br-sm shadow-[0_4px_12px_rgba(45,90,39,0.15)] relative overflow-hidden group" style="">
+<div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-5 transition-opacity"></div>
+                    Halo pak, saya ingin memastikan apakah jadwal penjemputan jam 2 siang nanti masih sesuai jadwal?
+                </div>
+</div>
+</div>
+<!-- Admin Message 2 -->
+<div class="flex gap-3 max-w-[85%]">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden shrink-0 mt-auto shadow-sm">
+<img alt="Agent Avatar" class="w-full h-full object-cover" data-alt="professional female customer support agent wearing a headset and subtle green uniform smiling warmly" src="assets/admin_avatar.png" style=""/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-[11px] text-outline ml-1" style="">Petugas Dina • 09:45</span>
+<div class="bg-surface-container-highest text-on-surface font-body-sm text-body-sm p-4 rounded-2xl rounded-bl-sm shadow-[0_2px_8px_rgba(0,0,0,0.02)]" style="">
+                    Tentu, tim kami sedang menyelesaikan rute di area sebelah. Estimasi tiba di lokasi Anda sekitar pukul 14:15. Mohon siapkan sampahnya ya!</div>
+</div>
+</div>
+</main>
+<!-- Bottom Input Area -->
+<footer class="bg-surface-container-lowest border-t border-surface-container-high shrink-0 pb-6 pt-3 px-container-padding flex flex-col gap-3 shadow-[0_-4px_24px_rgba(0,0,0,0.02)] relative z-10">
+<!-- Quick Replies -->
+<div class="flex overflow-x-auto gap-2 no-scrollbar -mx-container-padding px-container-padding pb-1">
+<button class="border border-outline-variant bg-surface-container-lowest rounded-full px-4 py-2 font-label-caps text-label-caps text-on-surface-variant whitespace-nowrap hover:bg-surface-container-low hover:border-outline transition-all active:scale-95" style="">
+                Jadwal kapan?
+            </button>
+<button class="border border-outline-variant bg-surface-container-lowest rounded-full px-4 py-2 font-label-caps text-label-caps text-on-surface-variant whitespace-nowrap hover:bg-surface-container-low hover:border-outline transition-all active:scale-95" style="">
+                Harga hari ini?
+            </button>
+<button class="border border-outline-variant bg-surface-container-lowest rounded-full px-4 py-2 font-label-caps text-label-caps text-on-surface-variant whitespace-nowrap hover:bg-surface-container-low hover:border-outline transition-all active:scale-95" style="">
+                Lokasi setor?
+            </button>
+</div>
+<!-- Input Field -->
+<div class="flex items-center gap-3">
+<div class="flex-1 bg-surface-container-low rounded-[24px] flex items-center px-4 py-3 border border-transparent focus-within:border-primary-container focus-within:bg-surface-container-lowest transition-all shadow-inner">
+<input class="bg-transparent border-none focus:ring-0 w-full font-body-sm text-body-sm text-on-surface placeholder:text-outline-variant p-0 outline-none" placeholder="Tulis pesan..." type="text"/>
+<button class="text-outline-variant hover:text-primary-container transition-colors ml-2 shrink-0" onclick="document.getElementById('chat-image-upload').click()">
+<span class="material-symbols-outlined" data-icon="attach_file" style="">attach_file</span>
+</button>
+<input type="file" id="chat-image-upload" accept="image/*" class="hidden" />
+</div>
+<button class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 hover:bg-primary transition-colors shadow-[0_4px_12px_rgba(45,90,39,0.2)] active:scale-95" style="">
+<span class="material-symbols-outlined" data-icon="send" data-weight="fill" style='font-variation-settings: "FILL" 1;'>send</span>
+</button>
+</div>
+</footer>
+</body></html>

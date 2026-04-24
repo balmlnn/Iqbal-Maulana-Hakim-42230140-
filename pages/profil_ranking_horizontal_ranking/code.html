@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profil - SampahCuan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-primary": "#a1d494",
+                      "tertiary-fixed-dim": "#ffb4a9",
+                      "on-background": "#1a1c1e",
+                      "surface-container-low": "#f3f3f6",
+                      "on-secondary-fixed-variant": "#005313",
+                      "tertiary-container": "#a50007",
+                      "on-error": "#ffffff",
+                      "surface": "#f9f9fc",
+                      "background": "#f9f9fc",
+                      "secondary-container": "#91f78e",
+                      "surface-variant": "#e2e2e5",
+                      "secondary-fixed": "#94f990",
+                      "on-tertiary-container": "#ffaea3",
+                      "surface-container-high": "#e8e8ea",
+                      "on-secondary": "#ffffff",
+                      "surface-dim": "#dadadc",
+                      "on-secondary-fixed": "#002204",
+                      "on-primary-fixed-variant": "#23501e",
+                      "surface-tint": "#3b6934",
+                      "primary-fixed": "#bcf0ae",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#930005",
+                      "surface-container-highest": "#e2e2e5",
+                      "on-tertiary-fixed": "#410001",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed": "#ffdad5",
+                      "on-surface-variant": "#42493e",
+                      "tertiary": "#790003",
+                      "surface-bright": "#f9f9fc",
+                      "on-surface": "#1a1c1e",
+                      "outline-variant": "#c2c9bb",
+                      "on-primary-container": "#9dd090",
+                      "primary-fixed-dim": "#a1d494",
+                      "secondary": "#006e1c",
+                      "on-primary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "primary-container": "#2d5a27",
+                      "inverse-surface": "#2f3133",
+                      "outline": "#72796e",
+                      "on-secondary-container": "#00731e",
+                      "surface-container": "#eeeef0",
+                      "inverse-on-surface": "#f0f0f3",
+                      "error-container": "#ffdad6",
+                      "primary": "#154212",
+                      "on-primary-fixed": "#002201",
+                      "secondary-fixed-dim": "#78dc77",
+                      "on-tertiary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "16px",
+                      "xs": "4px",
+                      "container-padding": "20px",
+                      "sm": "8px",
+                      "stack-gap": "12px",
+                      "unit": "4px",
+                      "lg": "24px",
+                      "xl": "32px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Manrope"
+                      ],
+                      "body-sm": [
+                              "Manrope"
+                      ],
+                      "display-lg": [
+                              "Manrope"
+                      ],
+                      "title-sm": [
+                              "Manrope"
+                      ],
+                      "headline-md": [
+                              "Manrope"
+                      ],
+                      "label-caps": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "title-sm": [
+                              "18px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-24">
+<main class="px-container-padding py-lg space-y-lg max-w-3xl mx-auto"><div class="absolute top-6 right-6 z-20">
+<button class="flex items-center justify-center w-10 h-10 rounded-full bg-white/80 backdrop-blur-sm shadow-sm border border-inverse-on-surface hover:bg-white transition-colors" style="">
+<span class="material-symbols-outlined text-on-surface-variant" style="">settings</span>
+</button>
+</div>
+<!-- Profile Summary Card -->
+<section class="bg-white rounded-xl shadow-[0_4px_20px_rgba(45,90,39,0.08)] p-md border border-inverse-on-surface flex flex-col items-center relative overflow-hidden">
+<div class="absolute top-0 w-full h-24 bg-gradient-to-b from-primary-fixed to-white opacity-30 pointer-events-none"></div>
+<div class="relative z-10 mb-4">
+<div class="w-24 h-24 rounded-full bg-surface-container-high overflow-hidden border-4 border-white shadow-sm">
+<img id="user-profile-img-main" alt="Anton" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_2Za9wyGSpGlTbNSUV_J4pDftrTKpZkWkpxAixcgcbWFX-rLzyR8LsWLHnSLAYheN8wv1klxD1guIxNcuGHJI8GAWsyHNb8_4CnIpsSkpdg6qlHQDnYv88NlJ1evFiOHutO0Q3m3r8_e3WlMrtRBhvCd7i6D8HacARxfuW7H5ibozvOfsy_vS4CSkDx3E2X7CcPIruyn82IzhG-_-tV-fGZIOFs_GGyJj3Sou5HsKtGl9gKkn9vfFmnayUib7heNNdAXgQHQSA-JX"/>
+</div>
+<button onclick="document.getElementById('profile-upload').click()" class="absolute top-0 right-0 transform translate-x-1 -translate-y-1 w-8 h-8 rounded-full bg-white shadow-md border border-inverse-on-surface flex items-center justify-center hover:bg-surface-container-low transition-colors z-20">
+<span class="material-symbols-outlined text-[18px] text-primary-container" style="font-variation-settings: 'wght' 600;">edit</span>
+</button>
+<input type="file" id="profile-upload" accept="image/*" class="hidden" />
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface text-center mb-1 z-10" style="">Anton</h2>
+<div class="flex items-center gap-1 text-primary-container z-10 mb-6">
+<span class="material-symbols-outlined" data-icon="eco" style='font-variation-settings: "FILL" 1;'>eco</span>
+<span class="font-title-sm text-title-sm" style="">Level 4: Pelindung Bumi</span>
+</div>
+<!-- Impact Stats -->
+<div class="w-full grid grid-cols-2 gap-sm z-10">
+<div class="bg-surface p-sm rounded-lg border border-surface-variant flex flex-col items-center justify-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-1 uppercase" style="">Total Setor</span>
+<span class="font-headline-md text-headline-md text-primary-container" style="">45 kg</span>
+</div>
+<div class="bg-surface p-sm rounded-lg border border-surface-variant flex flex-col items-center justify-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-1 uppercase" style="">Cuan Terkumpul</span>
+<span class="font-headline-md text-headline-md text-primary-container" style="">Rp 120k</span>
+</div>
+</div>
+</section>
+<!-- Leaderboard -->
+<section class="space-y-md">
+<div class="flex items-center justify-between px-xs">
+<h3 class="font-title-sm text-title-sm text-on-surface" style="">Ranking Warga Paling Aktif</h3>
+<button onclick="openTop10Modal()" class="w-10 h-10 flex items-center justify-center rounded-full bg-yellow-100 text-yellow-600 hover:bg-yellow-200 transition-colors shadow-sm border border-yellow-200 active:scale-95">
+    <span class="material-symbols-outlined" data-icon="trophy" style='font-variation-settings: "FILL" 1;'>trophy</span>
+</button>
+</div>
+<div class="flex items-end justify-center gap-2 px-1 pt-4 pb-2" id="leaderboard-container"></div>
+<div class="w-full h-px bg-surface-variant -mt-2"></div>
+</section>
+
+
+<!-- Top 10 Leaderboard Modal -->
+<div id="top10-modal" class="fixed inset-0 z-[100] flex items-end justify-center hidden">
+    <!-- Backdrop -->
+    <div id="top10-backdrop" class="absolute inset-0 bg-on-background/60 opacity-0 transition-opacity duration-300 backdrop-blur-sm" onclick="closeTop10Modal()"></div>
+    
+    <!-- Modal Content -->
+    <div id="top10-content" class="bg-surface-container-lowest w-full max-w-md rounded-t-[32px] relative z-10 transform translate-y-full transition-transform duration-300 flex flex-col max-h-[90vh] overflow-hidden shadow-2xl">
+        <!-- Header -->
+        <div class="p-lg pb-sm border-b border-surface-variant/50 relative bg-gradient-to-br from-primary-container to-primary text-on-primary">
+            <div class="w-12 h-1 bg-white/30 rounded-full mx-auto absolute top-3 left-1/2 -translate-x-1/2"></div>
+            <div class="flex flex-col items-center justify-center mt-6">
+                <div class="relative mb-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-200 to-yellow-500 rounded-full flex items-center justify-center shadow-lg border-2 border-yellow-100 z-10 relative">
+                        <span class="material-symbols-outlined text-yellow-900 text-4xl" style='font-variation-settings: "FILL" 1;'>social_leaderboard</span>
+                    </div>
+                    <div class="absolute inset-0 bg-yellow-400 blur-xl opacity-50 rounded-full"></div>
+                </div>
+                <h3 class="font-display-lg text-[24px] font-extrabold text-white text-center tracking-tight">Top 10 Pejuang Cuan</h3>
+                <p class="font-body-sm text-primary-fixed-dim text-center opacity-90">Berdasarkan total kilogram sampah disetor</p>
+            </div>
+            <button onclick="closeTop10Modal()" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors border border-white/20">
+                <span class="material-symbols-outlined text-white text-[20px]">close</span>
+            </button>
+        </div>
+        
+        <!-- List Container -->
+        <div class="overflow-y-auto flex-1 p-md flex flex-col gap-xs bg-surface" id="top10-list-container">
+            <!-- Dynamic List Injected Here -->
+        </div>
+    </div>
+</div>
+
+</main>
+
+<!-- Logout Confirmation Modal -->
+<div id="logout-modal" class="fixed inset-0 z-[110] flex items-center justify-center hidden px-4">
+    <!-- Backdrop -->
+    <div id="logout-backdrop" class="absolute inset-0 bg-on-background/60 opacity-0 transition-opacity duration-300 backdrop-blur-sm" onclick="closeLogoutModal()"></div>
+    
+    <!-- Modal Content -->
+    <div id="logout-content" class="bg-surface-container-lowest w-full max-w-sm rounded-3xl p-lg relative z-10 transform scale-95 opacity-0 transition-all duration-300 flex flex-col items-center shadow-2xl">
+        <div class="w-16 h-16 bg-error-container/30 rounded-full flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-error text-3xl">logout</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-on-surface text-center mb-2">Keluar Aplikasi?</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant text-center mb-6">Apakah Anda yakin ingin keluar dari akun SampahCuan?</p>
+        
+        <div class="flex gap-sm w-full">
+            <button onclick="closeLogoutModal()" class="flex-1 h-12 bg-surface-variant text-on-surface-variant rounded-xl font-title-sm text-title-sm hover:bg-surface-container-highest transition-colors active:scale-95">Batal</button>
+            <button onclick="confirmLogout()" class="flex-1 h-12 bg-error text-on-error rounded-xl font-title-sm text-title-sm hover:bg-error/90 transition-colors active:scale-95 shadow-md">Keluar</button>
+        </div>
+    </div>
+</div>
+
+<button class="fixed bottom-28 right-6 z-40 bg-red-600 hover:bg-red-700 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center transition-all active:scale-95 group" style="">
+<span class="material-symbols-outlined" style="">logout</span>
+<span class="absolute right-full mr-2 bg-red-600 text-white px-3 py-1 rounded-lg text-sm font-semibold opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap shadow-sm" style="">Keluar</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="bg-white dark:bg-zinc-950 font-['Manrope'] text-[10px] font-bold tracking-tight fixed bottom-0 w-full rounded-t-3xl border-t border-zinc-100 dark:border-zinc-800 shadow-[0_-4px_24px_rgba(45,90,39,0.06)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-6 md:hidden">
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 font-medium hover:text-green-700 transition-all active:scale-90 duration-150" href="#" style="">
+<span class="material-symbols-outlined mb-1" data-icon="home" style="">home</span>
+<span class="" style="">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 font-medium hover:text-green-700 transition-all active:scale-90 duration-150" href="#" style="">
+<span class="material-symbols-outlined mb-1" data-icon="calendar_month" style="">calendar_month</span>
+<span class="" style="">Jadwal</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 font-medium hover:text-green-700 transition-all active:scale-90 duration-150" href="#" style="">
+<span class="material-symbols-outlined mb-1" data-icon="recycling" style="">recycling</span>
+<span class="" style="">Setor</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 font-medium hover:text-green-700 transition-all active:scale-90 duration-150" href="#" style="">
+<span class="material-symbols-outlined mb-1" data-icon="history" style="">history</span>
+<span class="" style="">Riwayat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-green-800 dark:text-green-400 font-extrabold hover:text-green-700 transition-all active:scale-90 duration-150" href="#" style="">
+<span class="material-symbols-outlined mb-1" data-icon="person" style='font-variation-settings: "FILL" 1;'>person</span>
+<span class="" style="">Profil</span>
+</a>
+</nav>
+</body></html>
