@@ -103,6 +103,15 @@ stitch_fix_sampahcuan_app/
 
 ---
 
+## 🌐 GitHub Pages
+
+- Aplikasi ini sudah siap untuk di-publish dengan GitHub Pages dari `main` branch root.
+- Jika aktifkan GitHub Pages di repository, link preview akan menjadi:
+  `https://balmlnn.github.io/Iqbal-Maulana-Hakim-42230140-/`
+- Pastikan di Settings → Pages memilih branch `main` dan folder `/ (root)`.
+
+---
+
 ## 👨‍💼 Pembuat
 
 - **Nama**: Iqbal Maulana Hakim  
